@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// Copyright (c) 2026 Multiverse Enterprises
+
 /** The Energy branch, whose first focus is power electronics.
  *
  *  Concept and research. ME has designed no power hardware, built no bus, and

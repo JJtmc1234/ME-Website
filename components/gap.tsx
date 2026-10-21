@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// Copyright (c) 2026 Multiverse Enterprises
+
 /** The Factorio gap, drawn as two lists with a measured space between them.
  *
  *  Factorio does not run on ME OS. The point of this panel is that the

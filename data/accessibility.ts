@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// Copyright (c) 2026 Multiverse Enterprises
+
 /** ME's intent that interfaces be multimodal.
  *
  *  Statements of design intent. ME builds no medical device, makes no medical

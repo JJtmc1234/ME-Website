@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// Copyright (c) 2026 Multiverse Enterprises
+
 "use client";
 import { useSyncExternalStore } from "react";
 function subscribe(listener:()=>void){window.addEventListener("hashchange",listener);return ()=>window.removeEventListener("hashchange",listener);}

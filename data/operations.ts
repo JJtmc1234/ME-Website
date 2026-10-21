@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// Copyright (c) 2026 Multiverse Enterprises
+
 /** How ME intends to run critical functions once there is something to run.
  *
  *  Philosophy, not a schedule. ME operates nothing around the clock today. No

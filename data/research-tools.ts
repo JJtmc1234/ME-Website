@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// Copyright (c) 2026 Multiverse Enterprises
+
 /** The research tool family.
  *
  *  Concept stage. None of these exist, in software or hardware. They are

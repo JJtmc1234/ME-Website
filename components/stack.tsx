@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// Copyright (c) 2026 Multiverse Enterprises
+
 /** Why one organisation holds so many branches, drawn instead of argued.
  *
  *  Each layer is built once and borrowed by everything above it. Nothing here

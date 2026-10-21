@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// Copyright (c) 2026 Multiverse Enterprises
+
 import { type Tier, tierOrder, tierRule, tierShort, tierTone } from "@/data/tiers";
 
 /** A drawn mark per tier. The shape carries the meaning, so the label survives

@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// Copyright (c) 2026 Multiverse Enterprises
+
 import { milestones } from "@/data/roadmap";
 
 /** Milestone ladders that have numbered steps. Only these get a meter, because

@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// Copyright (c) 2026 Multiverse Enterprises
+
 /** Company strategy, stated as targets and working plans rather than promises.
  *
  *  Nothing here is a commitment to a customer, a funder or a ship date. ME has

@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// Copyright (c) 2026 Multiverse Enterprises
+
 "use client";
 import {useSession} from "./session-provider";
 import Link from "next/link";

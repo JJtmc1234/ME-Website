@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// Copyright (c) 2026 Multiverse Enterprises
+
 /** Published milestones. Only milestones safe to state publicly appear here.
  *
  *  A completed milestone says what was verified and where, in as few words as

@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// Copyright (c) 2026 Multiverse Enterprises
+
 import { loop, tools } from "@/data/research-tools";
 
 /** The research tool family and the loop it serves. Concept stage: none of it

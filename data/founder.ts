@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// Copyright (c) 2026 Multiverse Enterprises
+
 /** Data for the founder page.
  *
  *  Everything here is public and sanitized on purpose. No credentials, hosts,

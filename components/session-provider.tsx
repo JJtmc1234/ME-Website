@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// Copyright (c) 2026 Multiverse Enterprises
+
 "use client";
 import {createContext,useCallback,useContext,useEffect,useRef,useState} from "react";
 const origin="https://me-portal.jjtmc.workers.dev";

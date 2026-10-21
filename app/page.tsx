@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// Copyright (c) 2026 Multiverse Enterprises
+
 import Link from "next/link";
 import Image from "next/image";
 import { Container, Eyebrow, Section } from "@/components/primitives";

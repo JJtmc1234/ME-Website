@@ -231,3 +231,14 @@ the apex, and the old project address redirects to the domain. Details are in
 
 `next/font` downloads Geist at build time, so the build machine needs network
 access once. The served site makes no external requests.
+
+## License
+
+The source code in this repository is licensed under the GNU Lesser General Public License,
+version 3 or later (LGPL-3.0-or-later). See `COPYING.LESSER` for the LGPL and `COPYING` for
+the GNU General Public License version 3, which the LGPL builds on. Source files carry an
+`SPDX-License-Identifier: LGPL-3.0-or-later` line.
+
+Copyright (c) 2026 Multiverse Enterprises.
+
+Images, logos and other artwork in this repository are not relicensed by this change. Third party packages installed by npm keep their own licenses.

@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// Copyright (c) 2026 Multiverse Enterprises
+
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 

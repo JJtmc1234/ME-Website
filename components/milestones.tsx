@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// Copyright (c) 2026 Multiverse Enterprises
+
 import { StatusBadge, TierBadge } from "@/components/status";
 import { milestones, type Milestone } from "@/data/roadmap";
 

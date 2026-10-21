@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// Copyright (c) 2026 Multiverse Enterprises
+
 import { runway } from "@/data/strategy";
 
 /** The 2035 line, drawn as an axis rather than described in paragraphs.

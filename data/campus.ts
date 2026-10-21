@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// Copyright (c) 2026 Multiverse Enterprises
+
 /** The HQ and campus concept.
  *
  *  Concept only. ME owns no campus, no building and no site. Nothing here has

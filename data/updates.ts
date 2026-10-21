@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// Copyright (c) 2026 Multiverse Enterprises
+
 /** Public log of real progress. Entries are added when something actually
  *  works, not when it is started. Dates are ISO so they sort and format.
  *

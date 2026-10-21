@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// Copyright (c) 2026 Multiverse Enterprises
+
 /** How outside feedback is sorted and what has been done with it.
  *
  *  Public safe. No names beyond what a person chose to put in the open

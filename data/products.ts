@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// Copyright (c) 2026 Multiverse Enterprises
+
 /** Product concepts and their honest current status.
  *
  *  ME has no physical hardware prototypes. Nothing here is commercially

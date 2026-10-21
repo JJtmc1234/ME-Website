@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// Copyright (c) 2026 Multiverse Enterprises
+
 /** ME's long term manufacturing model.
  *
  *  Concept and planning only. No factory cell, conveyor, inserter or line
