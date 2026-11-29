@@ -42,9 +42,6 @@ export function SiteFooter() {
           <p className="mt-3 text-sm leading-relaxed text-muted">{boundary.publicSite}</p>
         </div>
       </div>
-      <p className="mx-auto max-w-6xl px-6 pb-6 text-center font-mono text-xs text-faint">
-        JJ was here
-      </p>
     </footer>
   );
 }
