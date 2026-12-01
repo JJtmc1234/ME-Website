@@ -11,13 +11,13 @@ export const doc: AxDoc = {
     {
       h: "How to read this page",
       p: [
-        "The architecture below is the design the project has agreed on. It describes intent. Each part is marked as it stands on 2026-11-30: has run in a guest, host-tested code only, or plan. Only the kernel boot and M1 have run in a QEMU guest.",
+        "The architecture below is the design the project has agreed on. It describes intent. Each part is marked as it stands on 2026-11-30: verified in a guest, host-tested code only, or plan. Only the kernel boot is recorded as verified in a guest.",
       ],
     },
     {
       h: "Kernel",
       list: [
-        "Original modular monolithic kernel with a minimal core. Drivers would be loaded as modules, and boot critical code built in. Kernel and modules run in ring 0 and applications in ring 3. Status: the kernel boots in QEMU and prints a banner. M1 has run in a guest. Ring 3 programs have not run yet (M2 to M5).",
+        "Original modular monolithic kernel with a minimal core. Drivers would be loaded as modules, and boot critical code built in. Kernel and modules run in ring 0 and applications in ring 3. Status: the kernel boots in QEMU and prints a banner. Ring 3 programs are not recorded as running yet (M2 to M5).",
         "Languages: C and assembly, with Rust and C++ where appropriate, and Python for tooling. Status: C and assembly exist.",
       ],
     },
@@ -30,7 +30,7 @@ export const doc: AxDoc = {
     {
       h: "Compatibility",
       list: [
-        "Linux system calls beside native ones, with ELF loading and dynamic linking. Any compatibility claim would need executable tests. Status: host-tested code and plans. Nothing runs in a guest.",
+        "Linux system calls beside native ones, with ELF loading and dynamic linking. Any compatibility claim would need executable tests. Status: host-tested code and plans. Nothing is recorded as running in a guest.",
         "Windows applications through Wine, mostly outside the kernel. Status: plan.",
         "musl as the first C library, glibc for Linux compatibility, and an original library later. Status: musl is used to build the prototype programs on a host. They have not run in a guest.",
       ],
@@ -38,7 +38,7 @@ export const doc: AxDoc = {
     {
       h: "Filesystem and system layout",
       list: [
-        "A virtual filesystem layer with a native filesystem and support planned for ext4, Btrfs, NTFS, FAT32, exFAT, ISO 9660 and tmpfs. Status: an in memory root and an initramfs unpacker have run in a guest (M1). The rest is host-tested code or plan.",
+        "A virtual filesystem layer with a native filesystem and support planned for ext4, Btrfs, NTFS, FAT32, exFAT, ISO 9660 and tmpfs. Status: an in memory root and an initramfs unpacker are the target of milestone M1, which is not recorded as passed yet. The rest is host-tested code or plan.",
         "A mutable system with automatic snapshots and recovery, and hardware, configuration and services exposed as files. Status: plan.",
       ],
     },

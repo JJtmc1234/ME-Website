@@ -12,7 +12,7 @@ export const doc: AxDoc = {
       h: "In one paragraph",
       p: [
         "Axiovarn is an operating system with an original kernel, written by Multiverse Enterprises. The goal is a general purpose operating system for ordinary users, gamers, developers, administrators, server operators and AI researchers. That is a goal, not a description of what exists.",
-        "Today Axiovarn is a prototype. It runs in QEMU only. It has never run on physical hardware. Only the first of five prototype milestones has run in a virtual machine.",
+        "Today Axiovarn is a prototype. It runs in QEMU only. It has never run on physical hardware. The kernel boots in QEMU and prints a banner. None of the five prototype milestones is recorded as passed yet.",
       ],
     },
     {
@@ -40,7 +40,7 @@ export const doc: AxDoc = {
     {
       h: "Where to read next",
       p: [
-        "The status page says what works today. The milestones page lists the five prototype milestones and which have run. The repository page links the source.",
+        "The status page says what works today. The milestones page lists the five prototype milestones and says where each stands. The repository page links the source.",
       ],
     },
   ],

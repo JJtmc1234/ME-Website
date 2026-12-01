@@ -16,7 +16,7 @@ export default function AxiovarnDocsIndex() {
     <>
       <PageHeader
         eyebrow="Axiovarn documentation"
-        title="Everything written down about Axiovarn"
+        title="The documentation for Axiovarn"
         lead="Each page names the repository files it was written from, so a claim can be checked."
       />
       <Section>

@@ -3,13 +3,14 @@
 export const axiovarn = {
   name: "Axiovarn",
   tagline: "An original Unix-like operating system",
-  /** Public GitHub repository. */
+  /** Public GitHub repository. Confirm the repository is public before this
+   *  link is deployed: it is a dead link for visitors if it is not. */
   repoUrl: "https://github.com/JJtmc1234/Axiovarn",
   /** Date the status lines below were last checked against the repository. */
   checked: "2026-11-30",
   /** One line that must stay true. Used wherever Axiovarn is summarised. */
   stateLine:
-    "A prototype. Only the first milestone has run in a virtual machine. It has never run on physical hardware.",
+    "A prototype. The kernel boots in QEMU and prints a banner. None of the five prototype milestones is recorded as passed yet. It has never run on physical hardware.",
 } as const;
 
 /** What ME OS is going through, in one place, so every page that mentions it
