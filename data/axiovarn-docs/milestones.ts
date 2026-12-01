@@ -12,7 +12,7 @@ export const doc: AxDoc = {
       h: "The goal",
       p: [
         "The goal for the prototype is an interactive Axiovarn in QEMU. That means a bootable ISO, a shell on the serial console, keyboard and serial input, user mode, a root filesystem, loading programs, basic Unix commands, creating processes, and persistent storage where ready.",
-        "None of the five is recorded as passed in the repository yet. Test logs for M1 exist on branches that are not merged, and this page does not count them.",
+        "None of the five is recorded as passed on the main branch. Guest evidence for some of them exists only on scratch trees that are not merged, and this page does not count it.",
       ],
     },
     {
@@ -46,14 +46,17 @@ export const doc: AxDoc = {
       list: [
         "The dash shell runs a command that prints the word hi.",
         "toybox lists the root directory and the expected entries appear.",
+        "The checks are named echo, ls and exit. The guest must report three passes and no failures or skips.",
       ],
     },
     {
       h: "M5: an interactive shell",
-      p: ["Status: not recorded as passed yet."],
+      p: ["Status: not recorded as passed yet. The pass rule below has been written down and has not run on any guest."],
       list: [
         "Text typed over the serial console is answered by dash.",
-        "The pass condition is a typed echo command answered with the expected text, read from the guest's serial output.",
+        "The guest prints the begin and end markers for the suite with no failures and no skips, and the checks named setsid and shell_exit pass.",
+        "The serial output contains the whole lines AXV-SHELL READY, hi and axv-42. The exit command is typed last.",
+        "The guest does not exit by itself, because the shell is interactive. A host tool reads the serial log and decides the result.",
       ],
     },
     {

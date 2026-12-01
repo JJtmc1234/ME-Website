@@ -17,7 +17,7 @@ export const doc: AxDoc = {
     {
       h: "Kernel",
       list: [
-        "Original modular monolithic kernel with a minimal core. Drivers would be loaded as modules, and boot critical code built in. Kernel and modules run in ring 0 and applications in ring 3. Status: the kernel boots in QEMU and prints a banner. Ring 3 programs are not recorded as running yet (M2 to M5).",
+        "Original modular monolithic kernel with a minimal core. Drivers would be loaded as modules, and boot critical code built in. Kernel and modules run in ring 0 and applications in ring 3. Status: the kernel boots in QEMU and prints a banner. Ring 3 entry and a user preemption test have run in QEMU test runners. No user program milestone (M2 to M5) is recorded as passed on main.",
         "Languages: C and assembly, with Rust and C++ where appropriate, and Python for tooling. Status: C and assembly exist.",
       ],
     },

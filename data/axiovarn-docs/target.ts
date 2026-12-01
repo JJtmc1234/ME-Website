@@ -53,7 +53,7 @@ export const doc: AxDoc = {
     {
       h: "What counts as success",
       p: [
-        "Axiovarn is meant to boot in QEMU and on real hardware, install safely, run tested Linux and Windows applications and local AI, and pass independent and daily driver testing. Today the kernel boots in QEMU. Nothing else is recorded as verified in a guest.",
+        "Axiovarn is meant to boot in QEMU and on real hardware, install safely, run tested Linux and Windows applications and local AI, and pass independent and daily driver testing. Today the kernel boots in QEMU. The status page lists the other checks that have run.",
       ],
     },
   ],

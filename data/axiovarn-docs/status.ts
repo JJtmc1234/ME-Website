@@ -11,20 +11,34 @@ export const doc: AxDoc = {
     {
       h: "In words",
       p: [
-        "Axiovarn is a prototype. It runs in QEMU only. It has never run on physical hardware. The kernel boots and prints a banner. The five prototype milestones, M1 to M5, are the work in progress, and none of them is recorded as passed in the repository yet.",
+        "Axiovarn is a kernel prototype that boots in QEMU. It has never run on physical hardware. None of the five prototype milestones, M1 to M5, is recorded as passed on the main branch of the repository.",
         "Nothing on this page is a live feed. It was checked against the repository on 2026-11-30, and the repository moves faster than this page.",
       ],
     },
     {
-      h: "What has been verified in a virtual machine",
+      h: "Verified in QEMU, by label",
       list: [
-        "The original kernel boots through the Limine boot loader, in QEMU with UEFI firmware and with legacy BIOS firmware, and prints a banner.",
+        "QEMU-TESTED, headless, 2026-11-30: the boot smoke test, the BIOS and UEFI kernel smoke tests and an SMP test pass. The kernel prints its banner and halts.",
+        "QEMU-TESTED earlier, in test runners: spinlocks, hardened panic handling, ring 3 entry, per-CPU data, a user preemption test and a kernel stack randomisation test.",
+        "QEMU-TESTED in runner modes only: the virtio block driver and a virtio network frames self test. The block driver is linked into the default kernel, but nothing calls it at boot.",
       ],
     },
     {
-      h: "What exists only as code that was tested on a host, or as a plan",
+      h: "Tested on a host only, or planned",
       p: [
-        "Interrupts, parts of the memory manager, filesystems, system calls, process creation and user programs exist only as code tested on a host, or as plans. Many tests run on the host and not in a guest. A test on a host does not show that the code works inside the kernel.",
+        "The ax package manager tools, the host test and gate tooling, the filesystem and system call layers and most other subsystems exist as tested code or as plans. They are not running guests. A test on a host does not show that the code works inside the kernel.",
+        "Evidence for some milestones exists only on scratch trees that are not merged into main. This page does not count it.",
+      ],
+    },
+    {
+      h: "Not working or unverified",
+      list: [
+        "The installer and the desktop.",
+        "Networking beyond the self tests.",
+        "Real storage drivers. The NVMe driver has no flush.",
+        "AxiFS is a draft format specification only. There is no driver and no formatting tool.",
+        "AI features.",
+        "All hardware support.",
       ],
     },
     {
@@ -32,7 +46,6 @@ export const doc: AxDoc = {
       list: [
         "Tested only in QEMU. No testing on real hardware.",
         "No installer. A build must not be installed on a physical disk.",
-        "No networking, no persistent storage and no graphical environment.",
         "x86-64 is the only architecture built and tested. AArch64 and i686 are experimental or design only.",
         "Cases that timed out or were not run are not counted as passes.",
       ],
