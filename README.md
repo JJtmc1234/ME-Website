@@ -56,6 +56,9 @@ npm run lint       # eslint, including the Next.js rules
 | `/operations` | How ME intends to run critical functions: shifts, breaks, handoff logs, camera and machine safety, alert principles |
 | `/campus` | The HQ and campus concept: core, wings, separate buildings, borrowed bikes |
 | `/hardware` | The hardware status page: zero physical prototypes, stated plainly |
+| `/axiovarn` | Axiovarn, the new operating system: status in words, the ME OS retirement notice, links to the documentation and the source repository |
+| `/axiovarn/docs` | Index of the Axiovarn documentation |
+| `/axiovarn/docs/<slug>` | One documentation page. Content lives in `data/axiovarn-docs/`, one file per page, each naming the repository files it was written from |
 | `/roadmap` | How execution works, and every published milestone |
 | `/about` | Mission, long horizon philosophy, multimodal interfaces, shared systems |
 | `/feedback` | How to send criticism, linking the open community feedback document |

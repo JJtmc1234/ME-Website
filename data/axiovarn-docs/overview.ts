@@ -1,0 +1,47 @@
+import type { AxDoc } from "@/data/axiovarn-docs";
+
+export const doc: AxDoc = {
+  slug: "overview",
+  title: "What Axiovarn is",
+  summary:
+    "An original Unix-like operating system by Multiverse Enterprises. A prototype that runs in QEMU only.",
+  sources: ["README.md", "docs/TARGET.md", "docs/PHILOSOPHY.md"],
+  checked: "2026-11-30",
+  blocks: [
+    {
+      h: "In one paragraph",
+      p: [
+        "Axiovarn is an operating system with an original kernel, written by Multiverse Enterprises. The goal is a general purpose operating system for ordinary users, gamers, developers, administrators, server operators and AI researchers. That is a goal, not a description of what exists.",
+        "Today Axiovarn is a prototype. It runs in QEMU only. It has never run on physical hardware. Only the first of five prototype milestones has run in a virtual machine.",
+      ],
+    },
+    {
+      h: "What is original",
+      list: [
+        "The kernel is original. It is not Linux, FreeBSD or Windows NT.",
+        "Existing open source components are used where their licences allow, and they keep their own notices.",
+        "The boot loader is Limine, an existing project.",
+      ],
+    },
+    {
+      h: "What it is meant to be",
+      p: [
+        "Axiovarn is intended to be a Unix-like system with a package manager called ax, local AI as an optional feature, and no dependence on AI for ordinary computing. These are design goals. See the principles page.",
+      ],
+    },
+    {
+      h: "What it is not",
+      list: [
+        "Not a release. No installable image is published.",
+        "Not tested on physical hardware.",
+        "Not a replacement for any system you use today.",
+      ],
+    },
+    {
+      h: "Where to read next",
+      p: [
+        "The status page says what works today. The milestones page lists the five prototype milestones and which have run. The repository page links the source.",
+      ],
+    },
+  ],
+};

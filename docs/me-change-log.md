@@ -53,6 +53,15 @@ without editing.
   conditional expression, and M8, values that can be given names. Still QEMU
   only, never booted on a physical machine.
 
+## 2026-11-30
+
+- The website was reworked to cover Axiovarn, ME's new operating system, with a
+  documentation section under `/axiovarn`, and to say that ME OS is being
+  retired. The retirement wording is a plain factual draft that still needs the
+  CEO's approval. It gives no dates, no migration plan and no promises. Axiovarn
+  is a prototype that runs in QEMU only. Only its first milestone has run in a
+  virtual machine, and it has never run on physical hardware.
+
 ## How to add an entry
 
 One dated heading per day that had a decision worth remembering. Short lines,

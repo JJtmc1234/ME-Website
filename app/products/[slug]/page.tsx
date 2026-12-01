@@ -13,6 +13,7 @@ import { ResearchToolFamily } from "@/components/research-tools";
 import { products, productBySlug, statusMeaning } from "@/data/products";
 import { tierShort } from "@/data/tiers";
 import { milestones } from "@/data/roadmap";
+import { meOsRetirement } from "@/data/axiovarn";
 
 const meterNotes: Record<string, string> = {
   "ME OS": "Verified in QEMU. Boots in VirtualBox too. Never booted on physical hardware.",
@@ -52,6 +53,20 @@ export default async function ProductPage({ params }: PageProps<"/products/[slug
   return (
     <>
       <PageHeader eyebrow={product.name} title={product.tagline} lead={product.summary} />
+
+      {product.slug === "me-os" ? (
+        <section aria-label="Retirement notice" className="border-b border-line bg-surface">
+          <div className="mx-auto w-full max-w-6xl px-5 py-4 sm:px-8">
+            <p className="text-sm leading-relaxed text-muted">
+              <span className="label mr-3">Notice</span>
+              {meOsRetirement.statement}{" "}
+              <Link href="/axiovarn" className="underline">
+                About Axiovarn
+              </Link>
+            </p>
+          </div>
+        </section>
+      ) : null}
 
       <Section>
         <div className="grid gap-5 lg:grid-cols-[1.6fr_1fr]">

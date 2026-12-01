@@ -1,0 +1,17 @@
+import type { AxDoc } from "@/data/axiovarn-docs";
+import { meOsRetirement } from "@/data/axiovarn";
+
+export const doc: AxDoc = {
+  slug: "me-os",
+  title: "ME OS and Axiovarn",
+  summary: "What the retirement of ME OS means for this site, and where to read about Axiovarn.",
+  sources: [],
+  checked: "2026-11-30",
+  blocks: [
+    { h: "ME OS is being retired", p: [meOsRetirement.statement] },
+    {
+      h: "Where to go",
+      p: ["Axiovarn is a separate project. See the status page for what it does today."],
+    },
+  ],
+};

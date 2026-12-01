@@ -5,6 +5,7 @@
 import {useSession} from "./session-provider";
 import Link from "next/link";
 import { accountNav, boundary, primaryNav, secondaryNav, site } from "@/data/site";
+import { axiovarn } from "@/data/axiovarn";
 
 export function SiteFooter() {
   const {account,ready}=useSession();
@@ -40,6 +41,12 @@ export function SiteFooter() {
         <div>
           <p className="label">Scope</p>
           <p className="mt-3 text-sm leading-relaxed text-muted">{boundary.publicSite}</p>
+          <p className="mt-4 text-sm leading-relaxed text-muted">
+            Axiovarn source:{" "}
+            <a href={axiovarn.repoUrl} className="underline" rel="noreferrer">
+              GitHub
+            </a>
+          </p>
         </div>
       </div>
     </footer>

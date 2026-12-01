@@ -21,6 +21,7 @@ export type NavItem = { href: string; label: string; description?: string };
 
 export const primaryNav: NavItem[] = [
   { href: "/products", label: "Products", description: "What ME is building" },
+  { href: "/axiovarn", label: "Axiovarn", description: "The new operating system, and its documentation" },
   { href: "/research", label: "Research", description: "Branches and open questions" },
   { href: "/manufacturing", label: "Manufacturing", description: "How ME intends to build things" },
   { href: "/operations", label: "Operations", description: "Running critical systems safely" },

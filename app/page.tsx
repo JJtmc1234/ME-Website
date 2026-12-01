@@ -14,8 +14,9 @@ import { primaryNav, site } from "@/data/site";
 import { products } from "@/data/products";
 import { branches } from "@/data/research";
 import { milestones } from "@/data/roadmap";
+import { axiovarn, meOsRetirement } from "@/data/axiovarn";
 
-const featured = ["me-os", "holoprojector", "carl"];
+const featured = ["axiovarn", "holoprojector", "carl"];
 
 const meterNotes = {
   "ME OS": "QEMU and VirtualBox. Never on physical hardware.",
@@ -32,6 +33,22 @@ export default function HomePage() {
 
   return (
     <>
+      <section aria-label="Notice" className="border-b border-line bg-surface">
+        <Container className="py-4">
+          <p className="text-sm leading-relaxed text-muted">
+            <span className="label mr-3">Notice</span>
+            {meOsRetirement.statement}{" "}
+            <Link href="/axiovarn" className="underline">
+              About Axiovarn
+            </Link>
+            {" · "}
+            <a href={axiovarn.repoUrl} className="underline" rel="noreferrer">
+              Source on GitHub
+            </a>
+          </p>
+        </Container>
+      </section>
+
       <section className="relative overflow-hidden border-b border-line">
         <div aria-hidden className="grid-backdrop absolute inset-0" />
         <Container className="relative py-20 sm:py-28">

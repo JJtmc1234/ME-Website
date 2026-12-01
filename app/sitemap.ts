@@ -4,6 +4,7 @@
 import type { MetadataRoute } from "next";
 
 import { absoluteUrl } from "@/deployment.config.mjs";
+import { axiovarnDocs } from "@/data/axiovarn-docs";
 import { products } from "@/data/products";
 import { primaryNav, secondaryNav } from "@/data/site";
 
@@ -19,6 +20,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...primaryNav.map((item) => item.href),
     ...secondaryNav.map((item) => item.href),
     ...products.map((product) => `/products/${product.slug}`),
+    "/axiovarn/docs",
+    ...axiovarnDocs.map((entry) => `/axiovarn/docs/${entry.slug}`),
   ];
 
   return routes.map((path) => ({

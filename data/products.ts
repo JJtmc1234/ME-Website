@@ -58,6 +58,31 @@ export const statusMeaning: Record<Status, string> = {
 
 export const products: Product[] = [
   {
+    slug: "axiovarn",
+    name: "Axiovarn",
+    tagline: "An original Unix-like operating system",
+    status: "Software Prototype",
+    tier: "BUILDING NOW",
+    kind: "Software",
+    summary:
+      "An operating system with an original kernel, written by ME. A prototype that runs in QEMU only.",
+    purpose:
+      "ME OS is being retired. Axiovarn is Multiverse Enterprises' new operating system.",
+    points: [
+      "Original kernel, started from nothing, booted through the Limine bootloader",
+      "Aims to be an ordinary operating system first, with local AI as an optional feature",
+      "Original kernel under GPL-3.0-only, original libraries under LGPL-3.0-only, tools under MIT",
+      "Developed in the open, with every result labelled by how it was checked",
+    ],
+    now: "Prototype. Only the first of five prototype milestones has run in a virtual machine. It has never run on physical hardware.",
+    currentMilestone:
+      "M1 has run in a QEMU guest: the kernel mounts an in memory root, unpacks an initramfs, lists it and prints a file. M2 to M5 (a first program in user mode, starting programs, a shell command, an interactive shell) have not run.",
+    longTerm:
+      "A general purpose operating system for ordinary users, developers and servers, tested in QEMU first. It is a goal, not a product. Nothing here is a release, and no date is promised.",
+    related: ["me-os"],
+    availability: "Not available. Source only, and it runs in a virtual machine.",
+  },
+  {
     slug: "me-os",
     name: "ME OS",
     tagline: "An agent native operating system",

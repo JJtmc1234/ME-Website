@@ -1,0 +1,28 @@
+/** Facts about Axiovarn that more than one page uses. */
+
+export const axiovarn = {
+  name: "Axiovarn",
+  tagline: "An original Unix-like operating system",
+  /** Public GitHub repository. */
+  repoUrl: "https://github.com/JJtmc1234/Axiovarn",
+  /** Date the status lines below were last checked against the repository. */
+  checked: "2026-11-30",
+  /** One line that must stay true. Used wherever Axiovarn is summarised. */
+  stateLine:
+    "A prototype. Only the first milestone has run in a virtual machine. It has never run on physical hardware.",
+} as const;
+
+/** What ME OS is going through, in one place, so every page that mentions it
+ *  agrees.
+ *
+ *  PENDING CEO APPROVAL. The CEO asked for the site to say that ME OS is being
+ *  retired and gave no text. This is a plain factual line, drafted for him to
+ *  edit. Edit `statement` here and nothing else needs to change.
+ *
+ *  It does not call Axiovarn a successor, and it gives no dates, migration
+ *  plans, support promises or availability claims. Keep it that way unless the
+ *  CEO says otherwise. */
+export const meOsRetirement = {
+  statement:
+    "ME OS is being retired. Axiovarn is Multiverse Enterprises' new operating system.",
+} as const;
