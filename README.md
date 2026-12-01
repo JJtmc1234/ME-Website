@@ -44,6 +44,12 @@ npm run start      # serve the production build
 npm run lint       # eslint, including the Next.js rules
 ```
 
+After a build, `node scripts/check-pages.mjs` checks the static export in `out/` for dead
+internal links, missing assets and a short list of accessibility basics (page language,
+title, one h1, a main landmark, image alt text, link text, heading order, duplicate ids).
+It uses only the standard library, makes no network request and writes nothing. External
+links are listed and never fetched.
+
 ## Site structure
 
 | Route | Purpose |

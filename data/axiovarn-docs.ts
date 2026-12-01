@@ -34,6 +34,7 @@ import { doc as milestones } from "@/data/axiovarn-docs/milestones";
 import { doc as testing } from "@/data/axiovarn-docs/testing";
 import { doc as architecture } from "@/data/axiovarn-docs/architecture";
 import { doc as target } from "@/data/axiovarn-docs/target";
+import { doc as storage } from "@/data/axiovarn-docs/storage";
 import { doc as building } from "@/data/axiovarn-docs/building";
 import { doc as licensing } from "@/data/axiovarn-docs/licensing";
 import { doc as principles } from "@/data/axiovarn-docs/principles";
@@ -47,6 +48,7 @@ export const axiovarnDocs: AxDoc[] = [
   milestones,
   testing,
   architecture,
+  storage,
   target,
   building,
   licensing,
