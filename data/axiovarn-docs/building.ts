@@ -6,7 +6,7 @@ export const doc: AxDoc = {
   summary:
     "How to build the kernel and boot it in QEMU on a development machine. QEMU only. Never on a real machine.",
   sources: ["docs/BUILDING.md", "Makefile"],
-  checked: "2026-11-30",
+  checked: "2026-12-02",
   blocks: [
     {
       h: "Read this first",

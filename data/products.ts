@@ -74,9 +74,9 @@ export const products: Product[] = [
       "Original kernel under GPL-3.0-only, original libraries under LGPL-3.0-only, tools under MIT",
       "Results are labelled by how they were checked",
     ],
-    now: "Prototype. The kernel boots in QEMU and prints a banner. None of the five prototype milestones is recorded as passed yet. It has never run on physical hardware.",
+    now: "Prototype. The kernel boots in QEMU. Two of the five prototype milestones, M1 and M4, are recorded as passed in QEMU, and M4 only in a special build. It has never run on physical hardware.",
     currentMilestone:
-      "The kernel boots in QEMU. The five prototype milestones are the work in progress: M1 is an in memory root and an initramfs listing, M2 a first program in user mode, M3 starting a program, M4 a shell command, M5 an interactive shell. None is recorded as passed yet.",
+      "The kernel boots in QEMU. M1 (an in memory root and an initramfs listing) passed 22 of 22 QEMU boots. M4 (a shell command and a Unix command) passed once, in a special build that is not the default image. M2 and M3 have no gate of their own, because the M4 gate exercises their paths. M5 (an interactive shell) has not run.",
     longTerm:
       "A general purpose operating system for ordinary users, developers and servers, tested in QEMU first. It is a goal, not a product. Nothing here is a release, and no date is promised.",
     related: ["me-os"],

@@ -6,19 +6,21 @@ export const doc: AxDoc = {
   summary:
     "What Axiovarn does today, what it does not, and how each statement was checked. A prototype that runs in QEMU only.",
   sources: ["docs/STATUS.md", "docs/PROTOTYPE.md", "docs/DONE.md", "docs/KNOWN-LIMITATIONS.md"],
-  checked: "2026-11-30",
+  checked: "2026-12-02",
   blocks: [
     {
       h: "In words",
       p: [
-        "Axiovarn is a kernel prototype that boots in QEMU. It has never run on physical hardware. None of the five prototype milestones, M1 to M5, is recorded as passed on the main branch of the repository.",
-        "Nothing on this page is a live feed. It was checked against the repository on 2026-11-30, and the repository moves faster than this page.",
+        "Axiovarn is a kernel prototype that boots in QEMU. It has never run on physical hardware. Two of the five prototype milestones are recorded as passed on the main branch of the repository: M1 and M4. M4 passes only in a special build. The default image does not boot to a shell. M5 has not run.",
+        "Nothing on this page is a live feed. It was checked against the repository on 2026-12-02, and the repository moves faster than this page.",
       ],
     },
     {
       h: "Verified in QEMU, by label",
       list: [
-        "QEMU-TESTED, headless, 2026-11-30: the boot smoke test, the BIOS and UEFI kernel smoke tests and an SMP test pass. The kernel prints its banner and halts.",
+        "QEMU-TESTED, milestone M1: 22 of 22 boots as required, with UEFI and BIOS firmware, KVM and a split interrupt controller. The kernel mounts an in memory root, unpacks an initramfs, lists it and prints a file. Not run: SMP, TCG, the rich profile, the default interrupt controller.",
+        "QEMU-TESTED, milestone M4: once, by one runner. The shell ran echo hi, toybox listed the root directory and the exit check passed, with three passes and no failures or skips. Both negative controls failed as required. It needs a special build. Not run: the gate repeated, TCG, SMP, real hardware. One known gap: a hand loaded page table in the first user program setup.",
+        "QEMU-TESTED, headless, 2026-12-02: the boot smoke test, the BIOS and UEFI kernel smoke tests and an SMP test pass. The kernel prints its banner and halts.",
         "QEMU-TESTED earlier, in test runners: spinlocks, hardened panic handling, ring 3 entry, per-CPU data, a user preemption test and a kernel stack randomisation test.",
         "QEMU-TESTED in runner modes only: the virtio block driver and a virtio network frames self test. The block driver is linked into the default kernel, but nothing calls it at boot.",
       ],
@@ -27,7 +29,7 @@ export const doc: AxDoc = {
       h: "Tested on a host only, or planned",
       p: [
         "The ax package manager tools, the host test and gate tooling, the filesystem and system call layers and most other subsystems exist as tested code or as plans. They are not running guests. A test on a host does not show that the code works inside the kernel.",
-        "Evidence for some milestones exists only on scratch trees that are not merged into main. This page does not count it.",
+        "M2 and M3 have no gate of their own. The M4 gate exercises their paths: starting a program and waiting for it.",
       ],
     },
     {

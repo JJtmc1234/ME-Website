@@ -6,13 +6,13 @@ export const doc: AxDoc = {
   summary:
     "An original Unix-like operating system by Multiverse Enterprises. A prototype that runs in QEMU only.",
   sources: ["README.md", "docs/TARGET.md", "docs/PHILOSOPHY.md"],
-  checked: "2026-11-30",
+  checked: "2026-12-02",
   blocks: [
     {
       h: "In one paragraph",
       p: [
         "Axiovarn is an operating system with an original kernel, written by Multiverse Enterprises. The goal is a general purpose operating system for ordinary users, gamers, developers, administrators, server operators and AI researchers. That is a goal, not a description of what exists.",
-        "Today Axiovarn is a prototype. It runs in QEMU only. It has never run on physical hardware. The kernel boots in QEMU and prints a banner. None of the five prototype milestones is recorded as passed yet.",
+        "Today Axiovarn is a prototype. It runs in QEMU only. It has never run on physical hardware. The kernel boots in QEMU. Two of the five prototype milestones, M1 and M4, are recorded as passed in QEMU on main. M4 passes only in a special build that is not the default image.",
       ],
     },
     {

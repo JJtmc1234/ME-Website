@@ -5,7 +5,7 @@ export const doc: AxDoc = {
   title: "Repository and contributing",
   summary: "Where the source is, how it is laid out, and where to follow progress.",
   sources: ["README.md", "docs/STATUS.md", "docs/DONE.md", "TODO.md"],
-  checked: "2026-11-30",
+  checked: "2026-12-02",
   blocks: [
     {
       h: "Source",

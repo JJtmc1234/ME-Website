@@ -6,7 +6,7 @@ export const doc: AxDoc = {
   summary:
     "The planned native filesystem AxiFS is a draft specification only. The virtio block driver has run in QEMU test runners.",
   sources: ["docs/AXFS-SPEC.md", "docs/AXFS-LINUX.md", "docs/VIRTIO.md", "docs/STATUS.md"],
-  checked: "2026-11-30",
+  checked: "2026-12-02",
   blocks: [
     {
       h: "In words",

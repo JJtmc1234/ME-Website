@@ -5,7 +5,7 @@ export const doc: AxDoc = {
   title: "Principles",
   summary: "The rules Axiovarn is designed around. They are design goals, and most are not yet testable.",
   sources: ["docs/PHILOSOPHY.md"],
-  checked: "2026-11-30",
+  checked: "2026-12-02",
   blocks: [
     {
       h: "The computer belongs to its owner",

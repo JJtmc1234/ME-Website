@@ -5,7 +5,7 @@ export const doc: AxDoc = {
   title: "Licensing",
   summary: "Which licence covers which part of Axiovarn, and what is still undecided.",
   sources: ["docs/LICENSING.md", "LICENSE"],
-  checked: "2026-11-30",
+  checked: "2026-12-02",
   blocks: [
     {
       h: "Policy",

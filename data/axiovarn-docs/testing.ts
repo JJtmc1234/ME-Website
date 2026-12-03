@@ -6,7 +6,7 @@ export const doc: AxDoc = {
   summary:
     "Every result is labelled by how it was checked. Tests that never ran are written as not run, never as passed.",
   sources: ["docs/PROTOTYPE.md", "docs/KNOWN-LIMITATIONS.md"],
-  checked: "2026-11-30",
+  checked: "2026-12-02",
   blocks: [
     {
       h: "Evidence labels",

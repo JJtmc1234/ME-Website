@@ -6,7 +6,7 @@ export const doc: AxDoc = {
   title: "ME OS and Axiovarn",
   summary: "What the retirement of ME OS means for this site, and where to read about Axiovarn.",
   sources: [],
-  checked: "2026-11-30",
+  checked: "2026-12-02",
   blocks: [
     { h: "ME OS is being retired", p: [meOsRetirement.statement] },
     {

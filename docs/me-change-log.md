@@ -63,6 +63,14 @@ without editing.
   milestone is recorded as passed yet, and it has never run on physical
   hardware.
 
+## 2026-12-02
+
+- The Axiovarn pages were updated to match the repository's status file, which
+  now records two of the five prototype milestones as passed in QEMU: M1, an in
+  memory root and an initramfs listing, and M4, a shell command and a Unix
+  command. M4 passes only in a special build, not in the default image. M5 has
+  not run. Nothing has run on physical hardware.
+
 ## How to add an entry
 
 One dated heading per day that had a decision worth remembering. Short lines,

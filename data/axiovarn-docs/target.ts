@@ -6,7 +6,7 @@ export const doc: AxDoc = {
   summary:
     "Who Axiovarn is meant for, the hardware it is designed around, and the release gates. All of it is a plan.",
   sources: ["docs/TARGET.md", "docs/ROADMAP.md"],
-  checked: "2026-11-30",
+  checked: "2026-12-02",
   blocks: [
     {
       h: "Audience",
