@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// Copyright (c) 2026 Multiverse Enterprises
 /** Facts about Axiovarn that more than one page uses. */
 
 export const axiovarn = {

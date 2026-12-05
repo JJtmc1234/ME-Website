@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// Copyright (c) 2026 Multiverse Enterprises
 /** Documentation for Axiovarn, one typed entry per page under /axiovarn/docs.
  *
  *  Every entry names the repository files it was written from in `sources`,

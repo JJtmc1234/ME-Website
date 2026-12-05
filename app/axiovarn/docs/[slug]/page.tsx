@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// Copyright (c) 2026 Multiverse Enterprises
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";

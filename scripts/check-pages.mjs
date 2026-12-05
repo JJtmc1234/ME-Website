@@ -1,4 +1,6 @@
 #!/usr/bin/env node
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// Copyright (c) 2026 Multiverse Enterprises
 /**
  * Checks the static export in out/ for dead internal links and a short list of
  * accessibility basics. Standard library only, no network, nothing written.
