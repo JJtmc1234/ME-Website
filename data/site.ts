@@ -39,6 +39,7 @@ export const secondaryNav: NavItem[] = [
   { href: "/portal", label: "ME Portal" },
   { href: "/hardware", label: "Hardware status" },
   { href: "/campus", label: "Campus concept" },
+  { href: "/lemfs", label: "LEMFS book" },
   { href: "/feedback", label: "Community feedback" },
 ];
 

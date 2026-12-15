@@ -15,6 +15,14 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # The LEMFS book is built in from its own repository, so the site has to
+  # rebuild when that repository changes, not only when this one does.
+  # The hourly run needs no credentials. The dispatch event lets the LEMFS
+  # repository ask for an immediate rebuild, if a token for that is ever set up.
+  schedule:
+    - cron: "17 * * * *"
+  repository_dispatch:
+    types: [lemfs-updated]
 
 permissions:
   contents: read
@@ -33,6 +41,14 @@ jobs:
     steps:
       - name: Check out the repository
         uses: actions/checkout@v4
+
+      - name: Check out the LEMFS book
+        # Public repository, so the workflow's own token is enough. Whatever is
+        # on its default branch when this runs is what gets published.
+        uses: actions/checkout@v4
+        with:
+          repository: JJtmc1234/LEMFS
+          path: .lemfs
 
       - name: Set up Node
         uses: actions/setup-node@v4
@@ -64,13 +80,17 @@ jobs:
         env:
           BASE_PATH: ""
           SITE_URL: https://multiverse-enterprises.com
-        run: npm run build
+          LEMFS_BOOK_PATH: .lemfs/LEMFS-book.md
+        run: |
+          export LEMFS_COMMIT="$(git -C .lemfs rev-parse HEAD)"
+          npm run build
 
       - name: Check the export produced pages
         run: |
           test -f out/index.html || { echo "no out/index.html" >&2; exit 1; }
           test -f out/.nojekyll || { echo "no out/.nojekyll" >&2; exit 1; }
           test -f out/CNAME || { echo "no out/CNAME" >&2; exit 1; }
+          test -f out/lemfs/index.html || { echo "no out/lemfs/index.html" >&2; exit 1; }
           echo "exported $(find out -name 'index.html' | wc -l) pages"
 
       - name: Check nothing carries the old project path
@@ -93,7 +113,9 @@ jobs:
 
   deploy:
     name: Deploy to Pages
-    if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+    # Scheduled and dispatched runs belong here too. Without them, an hourly
+    # rebuild would build the new book and then quietly not publish it.
+    if: github.ref == 'refs/heads/main' && contains(fromJSON('["push","workflow_dispatch","schedule","repository_dispatch"]'), github.event_name)
     needs: build
     runs-on: ubuntu-latest
     environment:

@@ -65,6 +65,8 @@ links are listed and never fetched.
 | `/axiovarn` | Axiovarn, the new operating system: status in words, the ME OS retirement notice, links to the documentation and the source repository |
 | `/axiovarn/docs` | Index of the Axiovarn documentation |
 | `/axiovarn/docs/<slug>` | One documentation page. Content lives in `data/axiovarn-docs/`, one file per page, each naming the repository files it was written from |
+| `/lemfs` | Contents of the LEMFS book, "Linux Even More From Scratch", with the LEMFS commit the build used |
+| `/lemfs/<slug>` | One part or chapter of the book. Not stored here: built from `LEMFS-book.md` in the JJtmc1234/LEMFS repository, see `docs/deployment.md` |
 | `/roadmap` | How execution works, and every published milestone |
 | `/about` | Mission, long horizon philosophy, multimodal interfaces, shared systems |
 | `/feedback` | How to send criticism, linking the open community feedback document |
