@@ -9,7 +9,7 @@ const layers = [
   { role: "Products", members: "Holoprojector · Bracers · Lab Suit · Driver" },
   { role: "Agent layer", members: "Carl" },
   { role: "Shared tools", members: "Research tools · Manufacturing" },
-  { role: "Computing base", members: "ME OS" },
+  { role: "Computing base", members: "ME OS (being retired)" },
 ];
 
 export function SharedStack() {

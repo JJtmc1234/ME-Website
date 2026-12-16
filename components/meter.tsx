@@ -67,7 +67,7 @@ export function MilestoneMeter({
 /** Both ladders side by side. */
 export function MilestoneMeters({ notes }: { notes: Record<string, string> }) {
   return (
-    <div className="grid gap-5 sm:grid-cols-2">
+    <div className="panel grid gap-8 p-5 sm:grid-cols-2 sm:p-6 lg:col-span-2">
       {ladders.map((project) => (
         <MilestoneMeter key={project} project={project} note={notes[project]} />
       ))}

@@ -26,7 +26,7 @@ const meterNotes = {
  *  do, as fragments rather than paragraphs. */
 const software = [
   {
-    name: "ME OS",
+    name: "ME OS (being retired)",
     what: "A from scratch x86-64 operating system",
     where: "QEMU and VirtualBox, on an ordinary computer",
     notYet: ["Never booted on a physical machine", "Factorio does not run on it"],

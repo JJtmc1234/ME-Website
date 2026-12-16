@@ -14,7 +14,10 @@
  *  third signal and never the only one.
  */
 
-export type Tier = "BUILDING NOW" | "PLANNED" | "LONG-TERM" | "VERY LONG-TERM";
+/** RETIRED is not one of the four roadmap tiers and is deliberately absent from
+ *  `tierOrder`, so the legend does not list it. It marks work that has been
+ *  wound down, so nothing is claimed to be happening. */
+export type Tier = "BUILDING NOW" | "PLANNED" | "LONG-TERM" | "VERY LONG-TERM" | "RETIRED";
 
 export const tierOrder: Tier[] = [
   "BUILDING NOW",
@@ -29,6 +32,7 @@ export const tierShort: Record<Tier, string> = {
   PLANNED: "Next step written down, not started",
   "LONG-TERM": "Direction only, nobody building it",
   "VERY LONG-TERM": "Ambitious idea, nowhere near",
+  RETIRED: "Being retired, no new work",
 };
 
 export const tierTone: Record<Tier, string> = {
@@ -36,6 +40,7 @@ export const tierTone: Record<Tier, string> = {
   PLANNED: "text-status-prototype border-status-prototype/40 bg-status-prototype/8",
   "LONG-TERM": "text-status-research border-status-research/40 bg-status-research/8",
   "VERY LONG-TERM": "text-status-concept border-status-concept/40 bg-status-concept/8",
+  RETIRED: "text-faint border-line bg-transparent",
 };
 
 /** Read this before believing any tier on this site. */

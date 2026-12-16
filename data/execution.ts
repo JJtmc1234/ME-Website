@@ -23,8 +23,8 @@ export const projectStatus: ProjectStatus[] = [
   {
     name: "ME OS",
     slug: "me-os",
-    tier: "BUILDING NOW",
-    state: "QEMU and VirtualBox. Never booted on physical hardware. M1 to M28 verified.",
+    tier: "RETIRED",
+    state: "Being retired. Reached M28 in QEMU and VirtualBox. Never booted on physical hardware.",
     evidence: "Twenty host suites, and a headless boot that reads the framebuffer back",
   },
   {

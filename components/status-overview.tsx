@@ -11,7 +11,8 @@ import { teamReality } from "@/data/strategy";
 /** What exists today, as a fact table rather than a paragraph. Nothing here is
  *  a live readout, and every line names a limit as well as a capability. */
 const today = [
-  { name: "ME OS", state: "Boots in QEMU. Never on physical hardware." },
+  { name: "ME OS", state: "Being retired. Booted in QEMU only." },
+  { name: "Axiovarn", state: "Prototype. Boots in QEMU. Never on physical hardware." },
   { name: "Holoprojector", state: "Drives a simulator. No projector exists." },
   { name: "Carl", state: "One personal machine. Deployed nowhere." },
   { name: "Physical hardware", state: "None yet. Not one prototype." },

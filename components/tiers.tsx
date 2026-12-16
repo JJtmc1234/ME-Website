@@ -28,6 +28,9 @@ export function TierGlyph({ tier }: { tier: Tier }) {
       {tier === "LONG-TERM" ? (
         <rect x="1.5" y="1.5" width="9" height="9" strokeWidth="1.5" />
       ) : null}
+      {tier === "RETIRED" ? (
+        <path d="M2 2 L10 10 M10 2 L2 10" strokeWidth="1.5" />
+      ) : null}
       {tier === "VERY LONG-TERM" ? (
         <rect x="1.5" y="1.5" width="9" height="9" strokeWidth="1.5" strokeDasharray="2 2" />
       ) : null}
@@ -39,15 +42,17 @@ export function TierGlyph({ tier }: { tier: Tier }) {
 export function TierLegend({ compact = false }: { compact?: boolean }) {
   return (
     <div>
-      <ul className="flex flex-wrap gap-2">
+      <ul className="grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
         {tierOrder.map((tier) => (
           <li
             key={tier}
-            className={`flex min-w-0 items-center gap-2 border px-3 py-1.5 ${tierTone[tier]}`}
+            className={`flex min-w-0 flex-col gap-1.5 border px-4 py-3 ${tierTone[tier]}`}
           >
-            <TierGlyph tier={tier} />
-            <span className="font-mono text-[0.625rem] uppercase tracking-[0.12em]">
-              {tier}
+            <span className="flex items-center gap-2">
+              <TierGlyph tier={tier} />
+              <span className="font-mono text-[0.625rem] uppercase tracking-[0.12em]">
+                {tier}
+              </span>
             </span>
             <span className="text-xs text-muted">{tierShort[tier]}</span>
           </li>

@@ -87,7 +87,7 @@ export const products: Product[] = [
     name: "ME OS",
     tagline: "An agent native operating system",
     status: "Verified Software Milestone",
-    tier: "BUILDING NOW",
+    tier: "RETIRED",
     kind: "Software",
     summary:
       "An x86-64 operating system written from scratch, where agents are system components rather than programs on top.",
