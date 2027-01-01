@@ -13,7 +13,7 @@ export const doc: AxDoc = {
     {
       h: "In words",
       p: [
-        "Axiovarn is a kernel prototype that boots in QEMU. It has never run on physical hardware. M1 and M5 are recorded as passed on the main branch of the repository, M5 only in a special build. M4 fails on the current code. The default image does not boot to a shell.",
+        "Axiovarn is a kernel prototype that boots in QEMU. It has never run on physical hardware. M1, M4 and M5 are recorded as passed on the main branch of the repository, M4 and M5 only in special builds. The default image does not boot to a shell.",
         "Nothing on this page is a live feed. The milestone results were checked against the repository on 2027-01-01 and the rest on 2026-12-02, and the repository moves faster than this page.",
       ],
     },
@@ -21,7 +21,7 @@ export const doc: AxDoc = {
       h: "Verified in QEMU, by label",
       list: [
         "QEMU-TESTED, milestone M1: 22 of 22 boots as required, with UEFI and BIOS firmware, KVM and a split interrupt controller. The kernel mounts an in memory root, unpacks an initramfs, lists it and prints a file. Not run: SMP, TCG, the rich profile, the default interrupt controller.",
-        "QEMU-TESTED earlier, milestone M4, which now fails: once, by one runner. The shell ran echo hi, toybox listed the root directory and the exit check passed, with three passes and no failures or skips. Both negative controls failed as required. It needs a special build. Not run: the gate repeated, TCG, SMP, real hardware. One known gap: a hand loaded page table in the first user program setup.",
+        "QEMU-TESTED, milestone M4, 2027-01-01: twice each with UEFI and BIOS firmware, plus a negative control that failed as it should. The first recorded pass, once, by one runner: The shell ran echo hi, toybox listed the root directory and the exit check passed, with three passes and no failures or skips. Both negative controls failed as required. It needs a special build. Not run: the gate repeated, TCG, SMP, real hardware. One known gap: a hand loaded page table in the first user program setup.",
         "QEMU-TESTED, milestone M5, 2026-12-23: a shell on the serial console answered typed text, in a special build with UEFI and KVM. One passing boot and one wrong answer control.",
         "QEMU-TESTED, headless, 2026-12-02: the boot smoke test, the BIOS and UEFI kernel smoke tests and an SMP test pass. The kernel prints its banner and halts.",
         "QEMU-TESTED earlier, in test runners: spinlocks, hardened panic handling, ring 3 entry, per-CPU data, a user preemption test and a kernel stack randomisation test.",

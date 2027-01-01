@@ -13,13 +13,13 @@ export const doc: AxDoc = {
     {
       h: "How to read this page",
       p: [
-        "The architecture below is the design the project has agreed on. It describes intent. Each part is marked as it stands on 2026-12-02: verified in a guest, host-tested code only, or plan. The kernel boot and milestones M1 and M5 are recorded as verified in a guest.",
+        "The architecture below is the design the project has agreed on. It describes intent. Each part is marked as it stands on 2026-12-02: verified in a guest, host-tested code only, or plan. The kernel boot and milestones M1, M4 and M5 are recorded as verified in a guest.",
       ],
     },
     {
       h: "Kernel",
       list: [
-        "Original modular monolithic kernel with a minimal core. Drivers would be loaded as modules, and boot critical code built in. Kernel and modules run in ring 0 and applications in ring 3. Status: the kernel boots in QEMU and prints a banner. Ring 3 entry and a user preemption test have run in QEMU test runners. A shell ran on the serial console in the M5 gate, in a special build. The M4 gate fails on the current code.",
+        "Original modular monolithic kernel with a minimal core. Drivers would be loaded as modules, and boot critical code built in. Kernel and modules run in ring 0 and applications in ring 3. Status: the kernel boots in QEMU and prints a banner. Ring 3 entry and a user preemption test have run in QEMU test runners. A shell ran on the serial console in the M5 gate, in a special build. A shell command and a file listing ran in the M4 gate, in a special build.",
         "Languages: C and assembly, with Rust and C++ where appropriate, and Python for tooling. Status: C and assembly exist.",
       ],
     },

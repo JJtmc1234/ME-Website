@@ -6,7 +6,7 @@ export const doc: AxDoc = {
   slug: "milestones",
   title: "Prototype milestones M1 to M5",
   summary:
-    "The five steps from a booting kernel to an interactive shell. M1 and M5 are recorded as passed in QEMU on main. M4 currently fails.",
+    "The five steps from a booting kernel to an interactive shell. M1, M4 and M5 are recorded as passed in QEMU on main.",
   sources: ["docs/PROTOTYPE.md"],
   checked: "2027-01-01",
   blocks: [
@@ -14,7 +14,7 @@ export const doc: AxDoc = {
       h: "The goal",
       p: [
         "The goal for the prototype is an interactive Axiovarn in QEMU. That means a bootable ISO, a shell on the serial console, keyboard and serial input, user mode, a root filesystem, loading programs, basic Unix commands, creating processes, and persistent storage where ready.",
-        "M1 and M5 are recorded as passed in QEMU on the main branch, M5 only in a special build. M4 passed once earlier and fails on the current code.",
+        "M1, M4 and M5 are recorded as passed in QEMU on the main branch, M4 and M5 only in special builds.",
       ],
     },
     {
@@ -44,7 +44,7 @@ export const doc: AxDoc = {
     },
     {
       h: "M4: a shell command and a Unix command",
-      p: ["Status: failing on the current code. The boot stops after the echo check and before the file listing, and the cause is not yet known. It passed once earlier, by one runner, in a special build."],
+      p: ["Status: passed in QEMU on 2027-01-01 with KVM, in a special build, twice each with UEFI and BIOS firmware. A control that requires a missing file failed as it should. Signal handlers are not run yet. Not run: software emulation, several processors, real hardware."],
       list: [
         "The dash shell runs a command that prints the word hi.",
         "toybox lists the root directory and the expected entries appear.",
