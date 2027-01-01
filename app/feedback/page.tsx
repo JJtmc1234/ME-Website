@@ -5,7 +5,7 @@ import type { Metadata } from "next";
 
 import { pageMeta } from "@/lib/metadata";
 import { Container, PageHeader, Section } from "@/components/primitives";
-import { communityFeedbackDoc } from "@/data/site";
+import { communityFeedbackDoc, feedbackEmail } from "@/data/site";
 import { categories, process, processed, promise } from "@/data/feedback";
 
 export const metadata: Metadata = pageMeta({
@@ -59,6 +59,13 @@ export default function FeedbackPage() {
             </a>
             <p className="mt-4 font-mono text-xs text-faint">
               Hosted on Google Docs. Access may require a Google account.
+            </p>
+            <p className="mt-4 text-sm leading-relaxed text-muted">
+              You can also send feedback by email to{" "}
+              <a href={`mailto:${feedbackEmail}`} className="text-accent underline underline-offset-4">
+                {feedbackEmail}
+              </a>
+              .
             </p>
           </div>
 

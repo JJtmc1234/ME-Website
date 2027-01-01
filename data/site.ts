@@ -58,6 +58,9 @@ export const unlisted: NavItem[] = [{ href: "/founder", label: "Founder" }];
 export const communityFeedbackDoc =
   "https://docs.google.com/document/d/18eUJ0EzZkwMIqgS8boKKHCPKxKjzx21mWmUipSCd-Zs/edit";
 
+/** Public address for feedback by email. */
+export const feedbackEmail = "jjtmcmultiversal@gmail.com";
+
 /** The public site never touches internal systems. Recorded here so the
  *  boundary is documented in code as well as in the README. */
 export const boundary = {
