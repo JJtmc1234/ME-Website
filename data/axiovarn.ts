@@ -12,7 +12,7 @@ export const axiovarn = {
   checked: "2026-12-02",
   /** One line that must stay true. Used wherever Axiovarn is summarised. */
   stateLine:
-    "A prototype. The kernel boots in QEMU. The prototype milestones M1, M4 and M5 are recorded as passed in QEMU, M4 and M5 only in special builds. It has never run on physical hardware.",
+    "A prototype. The kernel boots in QEMU. The prototype milestones M1, M4 and M5 are recorded as passed in QEMU, M4 and M5 only in special builds. Since 2027-01-01 the ordinary QEMU build also starts up to a text prompt. It has no job control, no process list and no disk storage yet. It has never run on physical hardware.",
 } as const;
 
 /** What ME OS is going through, in one place, so every page that mentions it

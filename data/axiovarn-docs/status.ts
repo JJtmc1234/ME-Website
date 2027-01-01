@@ -13,7 +13,7 @@ export const doc: AxDoc = {
     {
       h: "In words",
       p: [
-        "Axiovarn is a kernel prototype that boots in QEMU. It has never run on physical hardware. M1, M4 and M5 are recorded as passed on the main branch of the repository, M4 and M5 only in special builds. The default image does not boot to a shell.",
+        "Axiovarn is a kernel prototype that boots in QEMU. It has never run on physical hardware. M1, M4 and M5 are recorded as passed on the main branch of the repository, M4 and M5 only in special builds. Since 2027-01-01 the ordinary QEMU build also starts up to a text prompt. It has no job control, no process list and no disk storage yet.",
         "Nothing on this page is a live feed. The milestone results were checked against the repository on 2027-01-01 and the rest on 2026-12-02, and the repository moves faster than this page.",
       ],
     },

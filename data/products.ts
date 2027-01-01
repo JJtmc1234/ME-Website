@@ -74,7 +74,7 @@ export const products: Product[] = [
       "Original kernel under GPL-3.0-only, original libraries under LGPL-3.0-only, tools under MIT",
       "Results are labelled by how they were checked",
     ],
-    now: "Prototype. The kernel boots in QEMU. The prototype milestones M1, M4 and M5 are recorded as passed in QEMU, M4 and M5 only in special builds. It has never run on physical hardware.",
+    now: "Prototype. The kernel boots in QEMU. The prototype milestones M1, M4 and M5 are recorded as passed in QEMU, M4 and M5 only in special builds. Since 2027-01-01 the ordinary QEMU build also starts up to a text prompt. It has no job control, no process list and no disk storage yet. It has never run on physical hardware.",
     currentMilestone:
       "The kernel boots in QEMU. M1 (an in memory root and an initramfs listing) passed 22 of 22 QEMU boots. M4 (a shell command and a Unix command) passed on 2027-01-01 in a special build, twice each with UEFI and BIOS firmware. M2 and M3 have no gate of their own, because the M4 gate exercises their paths. M5 (an interactive shell) is recorded as passed in a special build, with one UEFI boot that passed and one wrong answer control.",
     longTerm:
