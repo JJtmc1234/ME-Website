@@ -6,15 +6,15 @@ export const doc: AxDoc = {
   slug: "milestones",
   title: "Prototype milestones M1 to M5",
   summary:
-    "The five steps from a booting kernel to an interactive shell. Two of the five, M1 and M4, are recorded as passed in QEMU on main.",
+    "The five steps from a booting kernel to an interactive shell. M1 and M5 are recorded as passed in QEMU on main. M4 currently fails.",
   sources: ["docs/PROTOTYPE.md"],
-  checked: "2026-12-02",
+  checked: "2027-01-01",
   blocks: [
     {
       h: "The goal",
       p: [
         "The goal for the prototype is an interactive Axiovarn in QEMU. That means a bootable ISO, a shell on the serial console, keyboard and serial input, user mode, a root filesystem, loading programs, basic Unix commands, creating processes, and persistent storage where ready.",
-        "Two of the five, M1 and M4, are recorded as passed in QEMU on the main branch. M4 passes only in a special build. M5 has not run.",
+        "M1 and M5 are recorded as passed in QEMU on the main branch, M5 only in a special build. M4 passed once earlier and fails on the current code.",
       ],
     },
     {
@@ -44,7 +44,7 @@ export const doc: AxDoc = {
     },
     {
       h: "M4: a shell command and a Unix command",
-      p: ["Status: passed in QEMU on main, once, by one runner, in a special build. The default image does not boot to a shell. Both negative controls failed as required. Not run: the gate repeated, TCG, SMP, real hardware."],
+      p: ["Status: failing on the current code. The boot stops after the echo check and before the file listing, and the cause is not yet known. It passed once earlier, by one runner, in a special build."],
       list: [
         "The dash shell runs a command that prints the word hi.",
         "toybox lists the root directory and the expected entries appear.",
@@ -53,7 +53,7 @@ export const doc: AxDoc = {
     },
     {
       h: "M5: an interactive shell",
-      p: ["Status: not run. The pass rule below has been written down and has not run on any guest."],
+      p: ["Status: recorded as passed in QEMU on 2026-12-23, UEFI with KVM, in a special build: one passing boot and one wrong answer control. The control with no input was not a pass. BIOS and software emulation were not run for this record."],
       list: [
         "Text typed over the serial console is answered by dash.",
         "The guest prints the begin and end markers for the suite with no failures and no skips, and the checks named setsid and shell_exit pass.",
